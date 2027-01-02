@@ -11,7 +11,7 @@
 </div>
 
 <hr>
-## 🌊 My Journey & Skills Flow
+🌊 My Journey & Skills Flow
 
 <p align="center">
   <img src="https://img.shields.io/badge/CSE-AIML%20'28-orange?style=for-the-badge&logo=edu" />
