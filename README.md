@@ -57,7 +57,7 @@
   <h2 style="color:#00C4CC;">🧑‍💻 Professional Coding Journey</h2>
 </p>
 
-- 🎓 **B.Tech CSE (AI & ML), 2nd Year**  
+- 🎓 **B.Tech CSE (AI & ML), 3nd Year**  
   *DAV Institute of Engineering & Technology, Jalandhar, Punjab*
 - 💻 Strong foundation in **Web Development**, with hands-on experience in  
   **HTML, CSS, JavaScript, and Python**.
