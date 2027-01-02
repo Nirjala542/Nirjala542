@@ -68,7 +68,7 @@
 
 
 <div align="center">
-### 💻 Languages
+      💻 Languages
 <table>
 <tr>
 <td align="center" width="90">
